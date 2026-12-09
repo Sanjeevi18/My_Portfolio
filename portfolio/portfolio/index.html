@@ -1,0 +1,994 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <title>Sanjeevi G | Portfolio</title>
+
+    <link rel="icon" type="image/jpeg" href="/assets/mypic.jpeg" />
+    <link rel="shortcut icon" type="image/jpeg" href="/assets/mypic.jpeg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/mypic.jpeg" />
+    <link
+      rel="icon"
+      type="image/jpeg"
+      sizes="32x32"
+      href="/assets/mypic.jpeg"
+    />
+    <link
+      rel="icon"
+      type="image/jpeg"
+      sizes="16x16"
+      href="/assets/mypic.jpeg"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"
+    ></script>
+
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div id="preloader">
+      <div class="loader-text">&lt; Sanjeevi /&gt;</div>
+      <div class="loader-bar"></div>
+    </div>
+
+    <div class="scroll-progress"></div>
+
+    <div class="bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+
+    <nav class="navbar">
+      <div class="logo">&lt;Sanjeevi /&gt;</div>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Credentials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="navbar-controls">
+        <div class="theme-switch-wrapper">
+          <button id="theme-toggle" class="theme-btn">
+            <i class="fas fa-sun" id="theme-icon"></i>
+          </button>
+        </div>
+        <div class="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <header id="home" class="hero">
+      <div class="hero-container">
+        <div class="hero-text">
+          <p class="greeting fade-in-up">Hello, I'm</p>
+          <h1 class="name fade-in-up">Sanjeevi Gopalakrishnan</h1>
+          <div class="typing-container fade-in-up">
+            <span class="static-text">I am a </span>
+            <span class="dynamic-text"></span>
+            <span class="cursor">|</span>
+          </div>
+          <p class="description fade-in-up">
+            Building reliable and scalable digital solutions with Flutter and
+            the MERN stack.
+          </p>
+
+          <div class="cta-buttons fade-in-up">
+            <a href="#projects" class="hud-btn primary-glow">
+              <span class="hud-icon"><i class="fas fa-code"></i></span>
+              <span class="hud-text">View Work</span>
+            </a>
+
+            <a
+              href="/assets/sanjeevi_resume.pdf"
+              target="_blank"
+              class="hud-btn glass-glow"
+            >
+              <span class="hud-icon"><i class="fas fa-file-download"></i></span>
+              <span class="hud-text">Resume</span>
+            </a>
+
+            <a href="#contact" class="hud-btn secondary-glow">
+              <span class="hud-icon"><i class="fas fa-paper-plane"></i></span>
+              <span class="hud-text">Contact</span>
+            </a>
+          </div>
+
+          <div class="socials fade-in-up">
+            <a href="https://github.com/Sanjeevi18" target="_blank"
+              ><i class="fab fa-github"></i
+            ></a>
+            <a
+              href="https://linkedin.com/in/sanjeevi-g-969bb2224/"
+              target="_blank"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+            <a
+              href="https://play.google.com/store/apps/details?id=com.coreverse.donobooks"
+              target="_blank"
+              aria-label="Dono Books on Google Play"
+              ><i class="fab fa-google-play"></i
+            ></a>
+            <a href="#" class="email-trigger"
+              ><i class="fas fa-envelope"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="hero-image fade-in-up">
+          <div class="canvas-wrapper">
+            <canvas id="tech-canvas"></canvas>
+            <img src="/assets/mypic.jpeg" alt="Sanjeevi" class="profile-img" />
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="about" class="section">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-dashboard">
+        <div class="dashboard-card spotlight profile-stat-card">
+          <div class="stat-content">
+            <div class="stat-icon"><i class="fas fa-code-branch"></i></div>
+            <h3>Current Focus</h3>
+            <p>App Development</p>
+          </div>
+          <div class="stat-content">
+            <div class="stat-icon"><i class="fas fa-university"></i></div>
+            <h3>Education</h3>
+            <p>MCA Student</p>
+          </div>
+          <div class="stat-content">
+            <div class="stat-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <h3>Based In</h3>
+            <p>Tiruppur, India</p>
+          </div>
+        </div>
+        <div class="dashboard-card spotlight terminal-bio">
+          <div class="terminal-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="terminal-title">bio.js</span>
+          </div>
+          <div class="terminal-body">
+            <p>
+              <span class="keyword">const</span>
+              <span class="var">sanjeevi</span> = {
+            </p>
+            <p class="indent">
+              <span class="key">role:</span>
+              <span class="string">"Full Stack Developer"</span>,
+            </p>
+            <p class="indent">
+              <span class="key">education:</span>
+              <span class="string">"Kongu Engineering College"</span>,
+            </p>
+            <p class="indent">
+              <span class="key">mission:</span>
+              <span class="string">"Build scalable digital solutions"</span>,
+            </p>
+            <p class="indent">
+              <span class="key">traits:</span> [<span class="string"
+                >"Quick Learner"</span
+              >, <span class="string">"Problem Solver"</span>]
+            </p>
+            <p>};</p>
+          </div>
+        </div>
+        <div class="dashboard-card spotlight education-circuit">
+          <h3><i class="fas fa-graduation-cap"></i> Academic Log</h3>
+          <div class="circuit-item">
+            <div class="circuit-point"></div>
+            <div class="circuit-content">
+              <span class="circuit-year">2024 - 2026</span>
+              <h4>Master of Computer Applications</h4>
+              <p>
+                Kongu Engineering College |
+                <span class="highlight">CGPA: 7.29</span>
+              </p>
+            </div>
+          </div>
+          <div class="circuit-line"></div>
+          <div class="circuit-item">
+            <div class="circuit-point"></div>
+            <div class="circuit-content">
+              <span class="circuit-year">2021 - 2024</span>
+              <h4>Bachelor of Computer Applications</h4>
+              <p>
+                Nandha Arts and Science College |
+                <span class="highlight">72.80%</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2 class="section-title">Tech Stack</h2>
+      <div class="skills-grid-container">
+        <div class="skills-grid-track" id="skills-track-1"></div>
+        <div class="skills-grid-track" id="skills-track-2"></div>
+        <div class="skills-grid-track" id="skills-track-3"></div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <h2 class="section-title">Deployment History</h2>
+      <div class="mainframe-container">
+        <div class="mainframe-card spotlight active-job">
+          <div class="status-indicator">
+            <div class="status-light green pulse"></div>
+            <span class="status-text">ONLINE // PRESENT</span>
+          </div>
+          <div class="job-details">
+            <div class="job-header">
+              <h3>Full Stack Developer</h3>
+              <h4>
+                <i class="fas fa-building"></i> Mithra Home Tech Pvt. Ltd.
+              </h4>
+            </div>
+            <p>
+              Worked on Android and web applications using Flutter and Dart,
+              handling UI development, state management, REST API integration,
+              backend connectivity, PostgreSQL, and AWS deployment,
+              configuration, and troubleshooting. Full-time from April to June
+              2026, then part-time from July 2026 to the present.
+            </p>
+          </div>
+          <div class="job-year">
+            APR - JUN<br />2026<br />PART-TIME<br />PRESENT
+          </div>
+        </div>
+        <div class="mainframe-card spotlight archived-job">
+          <div class="status-indicator">
+            <div class="status-light yellow"></div>
+            <span class="status-text">ARCHIVED // INTERNSHIP</span>
+          </div>
+          <div class="job-details">
+            <div class="job-header">
+              <h3>Flutter Developer</h3>
+              <h4><i class="fas fa-building"></i> Coreverse Technologies</h4>
+            </div>
+            <p>
+              Developed and maintained mobile applications using Flutter and
+              Dart, including UI development, Firebase integration, and
+              application maintenance. Internship from September 2025 to
+              February 2026.
+            </p>
+          </div>
+          <div class="job-year">SEP 2025<br />FEB 2026</div>
+        </div>
+        <div class="mainframe-card spotlight archived-job">
+          <div class="status-indicator">
+            <div class="status-light yellow"></div>
+            <span class="status-text">ARCHIVED // INTERNSHIP</span>
+          </div>
+          <div class="job-details">
+            <div class="job-header">
+              <h3>Team Lead & Developer</h3>
+              <h4><i class="fas fa-building"></i> Lights Inc</h4>
+            </div>
+            <p>
+              Led the full development lifecycle of a finance portfolio
+              platform. Managed system architecture, implemented the MERN stack
+              backend, and handled deployment.
+            </p>
+          </div>
+          <div class="job-year">2025</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2 class="section-title">Featured Projects</h2>
+
+      <div class="desktop-grid-container desktop-only">
+        <div class="parallax-grid">
+          <div class="parallax-card spotlight">
+            <span class="project-index">01</span>
+            <div class="card-bg-icon"><i class="fas fa-chart-line"></i></div>
+            <div class="card-content">
+              <div class="card-top">
+                <h3>LigthsOn</h3>
+                <p class="project-desc">
+                  Smart financial tracking system. <br /><strong
+                    style="color: var(--success)"
+                    >Role: Team Lead</strong
+                  >
+                </p>
+              </div>
+              <div class="card-bottom">
+                <div class="tags">
+                  <span>React Native</span><span>Node.js</span
+                  ><span>MongoDB</span>
+                </div>
+                <a
+                  href="https://github.com/Sanjeevi18/LigthsOn"
+                  target="_blank"
+                  class="project-btn"
+                  >View Code <i class="fas fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="parallax-card spotlight">
+            <span class="project-index">02</span>
+            <div class="card-bg-icon"><i class="fas fa-book-open"></i></div>
+            <div class="card-content">
+              <div class="card-top">
+                <h3>Homework Manager</h3>
+                <p class="project-desc">
+                  Academic task organizer with real-time sync and interactive
+                  tasks.
+                </p>
+              </div>
+              <div class="card-bottom">
+                <div class="tags">
+                  <span>Flutter</span><span>Firebase</span><span>GetX</span>
+                </div>
+                <a
+                  href="https://github.com/Sanjeevi18/HomeWork-Management"
+                  target="_blank"
+                  class="project-btn"
+                  >View Code <i class="fas fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="parallax-card spotlight">
+            <span class="project-index">03</span>
+            <div class="card-bg-icon"><i class="fas fa-plane"></i></div>
+            <div class="card-content">
+              <div class="card-top">
+                <h3>Tourism System</h3>
+                <p class="project-desc">
+                  Dynamic tourism platform with package browsing and booking.
+                </p>
+              </div>
+              <div class="card-bottom">
+                <div class="tags">
+                  <span>PHP</span><span>MySQL</span><span>TS</span>
+                </div>
+                <a
+                  href="https://github.com/Sanjeevi18/TourismManagementSystem"
+                  target="_blank"
+                  class="project-btn"
+                  >View Code <i class="fas fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="parallax-card spotlight">
+            <span class="project-index">04</span>
+            <div class="card-bg-icon"><i class="fab fa-android"></i></div>
+            <div class="card-content">
+              <div class="card-top">
+                <h3>Attendance System</h3>
+                <p class="project-desc">
+                  GPS-based attendance app. <br /><strong
+                    style="color: var(--success)"
+                    >Role: Team Lead</strong
+                  >
+                </p>
+              </div>
+              <div class="card-bottom">
+                <div class="tags">
+                  <span>Flutter</span><span>Firebase</span>
+                </div>
+                <a
+                  href="https://github.com/Sanjeevi18/GPS_Attendence_System"
+                  target="_blank"
+                  class="project-btn"
+                  >View Code <i class="fas fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="parallax-card spotlight">
+            <span class="project-index">05</span>
+            <div class="card-bg-icon"><i class="fas fa-comments"></i></div>
+            <div class="card-content">
+              <div class="card-top">
+                <h3>Web Communication Tool</h3>
+                <p class="project-desc">
+                  Real-time chat app with authentication, group/private chat,
+                  and online status.
+                </p>
+              </div>
+              <div class="card-bottom">
+                <div class="tags">
+                  <span>MERN Stack</span><span>Socket.io</span
+                  ><span>Authentication</span>
+                </div>
+                <a
+                  href="https://github.com/Sanjeevi18/web-based-communication-tool"
+                  target="_blank"
+                  class="project-btn"
+                  >View Code <i class="fas fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="parallax-card spotlight">
+            <span class="project-index">06</span>
+            <div class="card-bg-icon">
+              <i class="fas fa-file-invoice-dollar"></i>
+            </div>
+            <div class="card-content">
+              <div class="card-top">
+                <h3>TUP Cloth Weight Billing App</h3>
+                <p class="project-desc">
+                  Precision billing app using gram-level calculations for
+                  accuracy.
+                </p>
+              </div>
+              <div class="card-bottom">
+                <div class="tags">
+                  <span>Flutter</span><span>GetX</span><span>Firebase</span>
+                </div>
+                <a
+                  href="https://github.com/Sanjeevi18/TUP_Cloth_billing"
+                  target="_blank"
+                  class="project-btn"
+                  >View Code <i class="fas fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="parallax-card spotlight">
+            <span class="project-index">07</span>
+            <div class="card-bg-icon"><i class="fas fa-brain"></i></div>
+            <div class="card-content">
+              <div class="card-top">
+                <h3>NEUROCINEMATICS</h3>
+                <p class="project-desc">
+                  Impact of Movie Genres on Mood Using ML models for wellness
+                  applications.
+                </p>
+              </div>
+              <div class="card-bottom">
+                <div class="tags">
+                  <span>Machine Learning</span><span>Random Forest</span
+                  ><span>XGBoost</span>
+                </div>
+                <a
+                  href="https://github.com/Sanjeevi18/NEUROCINEMATICS"
+                  target="_blank"
+                  class="project-btn"
+                  >View Code <i class="fas fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="parallax-card spotlight">
+            <span class="project-index">08</span>
+            <div class="card-bg-icon"><i class="fas fa-briefcase"></i></div>
+            <div class="card-content">
+              <div class="card-top">
+                <h3>Dono Books</h3>
+                <p class="project-desc">
+                  All-in-one business management solution focusing on
+                  scalability, simplicity, and regulatory compliance.
+                </p>
+              </div>
+              <div class="card-bottom">
+                <div class="tags">
+                  <span>Flutter</span><span>Firebase</span
+                  ><span>Cloud Functions</span>
+                </div>
+                <a
+                  href="https://play.google.com/store/apps/details?id=com.coreverse.donobooks"
+                  target="_blank"
+                  class="project-btn"
+                >
+                  View App <i class="fab fa-google-play"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="parallax-card spotlight">
+            <span class="project-index">09</span>
+            <div class="card-bg-icon"><i class="fas fa-tasks"></i></div>
+            <div class="card-content">
+              <div class="card-top">
+                <h3>Homework Manager Pro</h3>
+                <p class="project-desc">
+                  Comprehensive Flutter app for students to organize, track, and
+                  manage academic assignments with Google authentication.
+                </p>
+              </div>
+              <div class="card-bottom">
+                <div class="tags">
+                  <span>Flutter</span><span>Firebase</span><span>GetX</span
+                  ><span>Google Auth</span>
+                </div>
+                <a
+                  href="https://github.com/Sanjeevi18/HomeWork-Management"
+                  target="_blank"
+                  class="project-btn"
+                  >View Code <i class="fas fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="parallax-card spotlight">
+            <span class="project-index">10</span>
+            <div class="card-bg-icon"><i class="fab fa-aws"></i></div>
+            <div class="card-content">
+              <div class="card-top">
+                <h3>Cross-Account AWS Automation</h3>
+                <p class="project-desc">
+                  Personal practice project exploring secure automation between
+                  AWS accounts with temporary access.
+                </p>
+              </div>
+              <div class="card-bottom">
+                <div class="tags">
+                  <span>AWS Lambda</span><span>IAM</span><span>STS</span
+                  ><span>EC2</span><span>CloudTrail</span><span>Python</span
+                  ><span>Boto3</span>
+                </div>
+                <a href="#" class="project-btn"
+                  >Practice Project <i class="fas fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="parallax-card spotlight">
+            <span class="project-index">11</span>
+            <div class="card-bg-icon"><i class="fas fa-tools"></i></div>
+            <div class="card-content">
+              <div class="card-top">
+                <h3>Mithra Tech</h3>
+                <p class="project-desc">
+                  Service booking platform for installation, repair, and
+                  maintenance services, with separate customer and technician
+                  applications.
+                </p>
+              </div>
+              <div class="card-bottom">
+                <div class="tags">
+                  <span>Flutter</span><span>GetX</span><span>PostgreSQL</span
+                  ><span>AWS</span>
+                </div>
+                <a href="#" class="project-btn"
+                  >Case Study <i class="fas fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="mobile-project-marquee mobile-only"
+        id="mobile-project-scroll"
+      >
+        <div class="marquee-track">
+          <div class="mobile-project-card">
+            <span class="project-index">01</span>
+            <div class="card-bg-icon"><i class="fas fa-chart-line"></i></div>
+            <div class="mp-content">
+              <h3>LigthsOn</h3>
+              <p>
+                Smart financial tracking system.
+                <span style="color: var(--success)">Role: Team Lead</span>
+              </p>
+              <div class="mp-tags">
+                <span>React Native</span><span>Node.js</span>
+              </div>
+              <a
+                href="https://github.com/Sanjeevi18/LigthsOn"
+                target="_blank"
+                class="mp-btn"
+                >View Code <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <div class="mobile-project-card">
+            <span class="project-index">02</span>
+            <div class="card-bg-icon"><i class="fas fa-book-open"></i></div>
+            <div class="mp-content">
+              <h3>Homework Manager</h3>
+              <p>Academic task organizer with real-time sync.</p>
+              <div class="mp-tags">
+                <span>Flutter</span><span>Firebase</span>
+              </div>
+              <a
+                href="https://github.com/Sanjeevi18/HomeWork-Management"
+                target="_blank"
+                class="mp-btn"
+                >View Code <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <div class="mobile-project-card">
+            <span class="project-index">03</span>
+            <div class="card-bg-icon"><i class="fas fa-plane"></i></div>
+            <div class="mp-content">
+              <h3>Tourism System</h3>
+              <p>Dynamic tourism platform with package browsing.</p>
+              <div class="mp-tags"><span>PHP</span><span>MySQL</span></div>
+              <a
+                href="https://github.com/Sanjeevi18/TourismManagementSystem"
+                target="_blank"
+                class="mp-btn"
+                >View Code <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <div class="mobile-project-card">
+            <span class="project-index">04</span>
+            <div class="card-bg-icon"><i class="fab fa-android"></i></div>
+            <div class="mp-content">
+              <h3>Attendance System</h3>
+              <p>GPS-based attendance app.</p>
+              <div class="mp-tags">
+                <span>Flutter</span><span>Firebase</span>
+              </div>
+              <a
+                href="https://github.com/Sanjeevi18/GPS_Attendence_System"
+                target="_blank"
+                class="mp-btn"
+                >View Code <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <div class="mobile-project-card">
+            <span class="project-index">05</span>
+            <div class="card-bg-icon"><i class="fas fa-comments"></i></div>
+            <div class="mp-content">
+              <h3>Web Communication Tool</h3>
+              <p>Real-time chat with group/private messaging.</p>
+              <div class="mp-tags">
+                <span>MERN Stack</span><span>Socket.io</span>
+              </div>
+              <a
+                href="https://github.com/Sanjeevi18/web-based-communication-tool"
+                target="_blank"
+                class="mp-btn"
+                >View Code <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <div class="mobile-project-card">
+            <span class="project-index">06</span>
+            <div class="card-bg-icon">
+              <i class="fas fa-file-invoice-dollar"></i>
+            </div>
+            <div class="mp-content">
+              <h3>Cloth Weight Billing</h3>
+              <p>Precision gram-level billing accuracy.</p>
+              <div class="mp-tags"><span>Flutter</span><span>GetX</span></div>
+              <a
+                href="https://github.com/Sanjeevi18/TUP_Cloth_billing"
+                target="_blank"
+                class="mp-btn"
+                >View Code <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <div class="mobile-project-card">
+            <span class="project-index">07</span>
+            <div class="card-bg-icon"><i class="fas fa-brain"></i></div>
+            <div class="mp-content">
+              <h3>NEUROCINEMATICS</h3>
+              <p>Mood impact analysis using Machine Learning.</p>
+              <div class="mp-tags">
+                <span>ML</span><span>Random Forest</span>
+              </div>
+              <a
+                href="https://github.com/Sanjeevi18/NEUROCINEMATICS"
+                target="_blank"
+                class="mp-btn"
+                >View Code <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <div class="mobile-project-card">
+            <span class="project-index">08</span>
+            <div class="card-bg-icon"><i class="fas fa-briefcase"></i></div>
+            <div class="mp-content">
+              <h3>Dono Books</h3>
+              <p>Scalable business management & compliance.</p>
+              <div class="mp-tags">
+                <span>Flutter</span><span>Firebase</span>
+              </div>
+              <a
+                href="https://play.google.com/store/apps/details?id=com.coreverse.donobooks"
+                target="_blank"
+                class="mp-btn"
+                >View App <i class="fab fa-google-play"></i
+              ></a>
+            </div>
+          </div>
+          <div class="mobile-project-card">
+            <span class="project-index">09</span>
+            <div class="card-bg-icon"><i class="fas fa-tasks"></i></div>
+            <div class="mp-content">
+              <h3>Homework Manager Pro</h3>
+              <p>Academic task tracking with Google Auth.</p>
+              <div class="mp-tags">
+                <span>Flutter</span><span>Firebase</span><span>GetX</span>
+              </div>
+              <a
+                href="https://github.com/Sanjeevi18/homework-manager-pro"
+                target="_blank"
+                class="mp-btn"
+                >View Code <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <div class="mobile-project-card">
+            <span class="project-index">10</span>
+            <div class="card-bg-icon"><i class="fab fa-aws"></i></div>
+            <div class="mp-content">
+              <h3>Cross-Account AWS Automation</h3>
+              <p>Secure cross-account access and EC2 automation practice.</p>
+              <div class="mp-tags">
+                <span>Lambda</span><span>IAM</span><span>STS</span
+                ><span>Boto3</span>
+              </div>
+              <a href="#" class="mp-btn"
+                >Practice Project <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <div class="mobile-project-card">
+            <span class="project-index">11</span>
+            <div class="card-bg-icon"><i class="fas fa-tools"></i></div>
+            <div class="mp-content">
+              <h3>Mithra Tech</h3>
+              <p>
+                Customer and technician service booking apps for installation,
+                repair, and maintenance requests.
+              </p>
+              <div class="mp-tags">
+                <span>Flutter</span><span>GetX</span><span>PostgreSQL</span
+                ><span>AWS</span>
+              </div>
+              <a href="#" class="mp-btn"
+                >Case Study <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" class="section">
+      <h2 class="section-title">Credentials</h2>
+      <div class="credentials-container">
+        <div class="credentials-track">
+          <div class="cert-card spotlight">
+            <span class="project-index">01</span>
+            <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+            <div class="cert-content">
+              <div class="cert-info">
+                <h3>Web Development Internship</h3>
+                <h4>CodSoft</h4>
+                <span class="cert-date">Feb 2025 - Mar 2025</span>
+                <p>Completed 3 web projects including an Image Gallery.</p>
+              </div>
+            </div>
+          </div>
+          <div class="cert-card spotlight">
+            <span class="project-index">02</span>
+            <div class="cert-icon"><i class="fab fa-python"></i></div>
+            <div class="cert-content">
+              <div class="cert-info">
+                <h3>Python and Trends</h3>
+                <h4>Brainery Spot Technology</h4>
+                <span class="cert-date">10-Day Workshop</span>
+                <p>Intensive workshop covering modern Python trends.</p>
+              </div>
+            </div>
+          </div>
+          <div class="cert-card spotlight">
+            <span class="project-index">03</span>
+            <div class="cert-icon"><i class="fas fa-user-tie"></i></div>
+            <div class="cert-content">
+              <div class="cert-info">
+                <h3>Employability Training</h3>
+                <h4>RND SOFTECH</h4>
+                <span class="cert-date">2-Day Training</span>
+                <p>Professional development and soft skills training.</p>
+              </div>
+            </div>
+          </div>
+          <div class="cert-card spotlight">
+            <span class="project-index">04</span>
+            <div class="cert-icon"><i class="fas fa-desktop"></i></div>
+            <div class="cert-content">
+              <div class="cert-info">
+                <h3>Diploma in Computer Applications</h3>
+                <h4>DCA</h4>
+                <span class="cert-date">2-Month Course</span>
+                <p>Comprehensive course on computer fundamentals.</p>
+              </div>
+            </div>
+          </div>
+          <div class="cert-card spotlight">
+            <span class="project-index">05</span>
+            <div class="cert-icon"><i class="fab fa-github"></i></div>
+            <div class="cert-content">
+              <div class="cert-info">
+                <h3>GitHub Foundation</h3>
+                <h4>GitHub</h4>
+                <span class="cert-date">November 2025</span>
+                <p>
+                  Comprehensive understanding of Git fundamentals and GitHub
+                  collaboration workflows.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="cert-card spotlight">
+            <span class="project-index">06</span>
+            <div class="cert-icon"><i class="fab fa-aws"></i></div>
+            <div class="cert-content">
+              <div class="cert-info">
+                <h3>Cloud Master Program</h3>
+                <h4>Besant Technologies</h4>
+                <span class="cert-date">AWS Cloud and DevOps</span>
+                <p>
+                  Covered AWS Cloud, Linux Administration, CCNA Networking,
+                  Python, and DevOps.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2 class="section-title">Initialize Link</h2>
+      <div class="holo-container">
+        <div class="holo-card spotlight">
+          <div class="scanline"></div>
+          <div class="holo-header">
+            <div class="status-badge online">
+              <span class="pulse"></span> System Online
+            </div>
+            <div class="availability-text">Available for new opportunities</div>
+          </div>
+          <div class="holo-body">
+            <h3>Ready to Collaborate?</h3>
+            <p>
+              Initiate a connection protocol to discuss projects, freelance
+              work, or just to say hello. My inbox is always listening.
+            </p>
+            <button class="transmit-btn" id="open-modal-btn">
+              <i class="fas fa-satellite-dish"></i> Transmit Message
+            </button>
+          </div>
+          <div class="connection-grid">
+            <a href="#" class="conn-node email-trigger">
+              <div class="node-icon"><i class="fas fa-envelope"></i></div>
+              <span>Email</span>
+            </a>
+            <a href="tel:+918248658049" class="conn-node">
+              <div class="node-icon"><i class="fas fa-phone"></i></div>
+              <span>Phone</span>
+            </a>
+            <a
+              href="https://linkedin.com/in/sanjeevi-g-969bb2224/"
+              target="_blank"
+              class="conn-node"
+            >
+              <div class="node-icon"><i class="fab fa-linkedin-in"></i></div>
+              <span>LinkedIn</span>
+            </a>
+            <a
+              href="https://github.com/Sanjeevi18"
+              target="_blank"
+              class="conn-node"
+            >
+              <div class="node-icon"><i class="fab fa-github-alt"></i></div>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="email-modal" class="modal-overlay">
+      <div class="modal-content holo-card">
+        <div class="modal-header">
+          <h3><i class="fas fa-terminal"></i> Compose Transmission</h3>
+          <span class="close-modal">&times;</span>
+        </div>
+        <form id="contact-form">
+          <div class="form-group">
+            <label>Identity / Name</label>
+            <input
+              type="text"
+              name="from_name"
+              placeholder="Enter your name"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label>Contact Frequency / Email</label>
+            <input
+              type="email"
+              name="reply_to"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <input
+              type="text"
+              name="subject"
+              placeholder="Project / Inquiry"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label>Message Data</label>
+            <textarea
+              name="message"
+              rows="5"
+              placeholder="Type your message sequence here..."
+              required
+            ></textarea>
+          </div>
+          <button type="submit" class="btn primary">
+            Send Transmission <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <footer>
+      <div class="footer-bottom">
+        <p>
+          Designed & Built by Sanjeevi G © 2025 | Crafted with passion and
+          precision
+        </p>
+      </div>
+    </footer>
+
+    <script src="/js/keys.js"></script>
+    <script src="/js/script.js?v=4"></script>
+  </body>
+</html>

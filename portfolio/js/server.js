@@ -15,6 +15,26 @@ app.use(cors()); // Enable CORS
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
+// Expose only the browser-safe EmailJS settings to the frontend.
+app.get("/js/keys.js", (req, res) => {
+  const emailConfig = {
+    publicKey: process.env.EMAILJS_PUBLIC_KEY,
+    serviceId: process.env.EMAILJS_SERVICE_ID,
+    templateId: process.env.EMAILJS_TEMPLATE_ID,
+  };
+  const isConfigured = Object.values(emailConfig).every(
+    (value) => value && !value.startsWith("your_"),
+  );
+
+  res
+    .type("application/javascript")
+    .send(
+      `globalThis.EMAILJS_CONFIG = ${JSON.stringify(
+        isConfigured ? emailConfig : null,
+      )};`,
+    );
+});
+
 // Security headers
 app.use((req, res, next) => {
   res.setHeader("X-Content-Type-Options", "nosniff");
@@ -29,7 +49,7 @@ app.use(
   express.static(path.join(__dirname, ".."), {
     maxAge: "1d", // Cache static files for 1 day
     etag: true,
-  })
+  }),
 );
 
 // Specific route for assets
@@ -37,7 +57,7 @@ app.use(
   "/assets",
   express.static(path.join(__dirname, "..", "assets"), {
     maxAge: "7d", // Cache assets for 7 days
-  })
+  }),
 );
 
 // Main route - serve index.html

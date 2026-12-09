@@ -301,6 +301,12 @@ document
     event.preventDefault();
     const emailConfig = globalThis.EMAILJS_CONFIG;
     if (!emailConfig) {
+      btn.textContent = "Email service unavailable";
+      btn.style.background = "var(--secondary)";
+      setTimeout(() => {
+        btn.innerHTML = 'Send Transmission <i class="fas fa-paper-plane"></i>';
+        btn.style.background = "var(--primary)";
+      }, 3000);
       return;
     }
     const btn = this.querySelector("button");
