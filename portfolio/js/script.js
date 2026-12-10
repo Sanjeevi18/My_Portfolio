@@ -9,10 +9,10 @@ window.addEventListener("load", () => {
 
 /* --- CONTINUOUS SCROLL FUNCTIONALITY --- */
 function initContinuousScroll() {
-  // Duplicate content for seamless infinite scroll
-  duplicateScrollContent(".parallax-grid");
-  duplicateScrollContent(".credentials-track");
-  duplicateScrollContent(".marquee-track");
+  if (window.innerWidth > 900) {
+    duplicateScrollContent(".parallax-grid");
+    duplicateScrollContent(".credentials-track");
+  }
 }
 
 function duplicateScrollContent(selector) {
@@ -400,9 +400,10 @@ function setupSmoothScroll(selector) {
 document.addEventListener("DOMContentLoaded", () => {
   setupSmoothScroll(".desktop-grid-container"); // Projects
   setupSmoothScroll(".credentials-container"); // Credentials
-  createInfiniteScroll(".parallax-grid");
-  createInfiniteScroll(".credentials-track");
-  createInfiniteScroll(".marquee-track");
+  if (window.innerWidth > 900) {
+    createInfiniteScroll(".parallax-grid");
+    createInfiniteScroll(".credentials-track");
+  }
 
   // Enhanced mobile interactions
   initializeMobileEnhancements();
@@ -505,13 +506,10 @@ if (projectContainer) {
   let isDown = false;
   let startX;
   let scrollLeft;
-  let autoScrollSpeed = 0.8; // Adjust speed
-  let isPaused = false;
 
   // --- Drag Functionality ---
   projectContainer.addEventListener("mousedown", (e) => {
     isDown = true;
-    isPaused = true; // Pause auto-scroll on interaction
     projectContainer.classList.add("active");
     startX = e.pageX - projectContainer.offsetLeft;
     scrollLeft = projectContainer.scrollLeft;
@@ -519,13 +517,11 @@ if (projectContainer) {
 
   projectContainer.addEventListener("mouseleave", () => {
     isDown = false;
-    isPaused = false; // Resume auto-scroll
     projectContainer.classList.remove("active");
   });
 
   projectContainer.addEventListener("mouseup", () => {
     isDown = false;
-    isPaused = false;
     projectContainer.classList.remove("active");
   });
 
@@ -536,35 +532,6 @@ if (projectContainer) {
     const walk = (x - startX) * 2; // Scroll-fast
     projectContainer.scrollLeft = scrollLeft - walk;
   });
-
-  // Touch Events for Mobile
-  projectContainer.addEventListener("touchstart", () => {
-    isPaused = true;
-  });
-  projectContainer.addEventListener("touchend", () => {
-    setTimeout(() => {
-      isPaused = false;
-    }, 1000); // Resume after 1s
-  });
-
-  // --- Auto Scroll Logic ---
-  function autoScrollProjects() {
-    if (!isPaused && window.innerWidth <= 900) {
-      // If scrolled to the end, reset to 0 (simple loop)
-      if (
-        projectContainer.scrollLeft >=
-        projectContainer.scrollWidth - projectContainer.clientWidth - 1
-      ) {
-        projectContainer.scrollLeft = 0;
-      } else {
-        projectContainer.scrollLeft += autoScrollSpeed;
-      }
-    }
-    requestAnimationFrame(autoScrollProjects);
-  }
-
-  // Start the loop
-  autoScrollProjects();
 }
 
 /* ==========================================
