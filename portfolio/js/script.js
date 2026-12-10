@@ -106,9 +106,9 @@ function updateIcon(theme) {
 
 const dynamicText = document.querySelector(".dynamic-text");
 const words = [
-  "Full Stack Developer",
-  "Mobile App Developer",
-  "Web Developer",
+  "Web & Mobile App Developer",
+  "Junior Cloud Support",
+  "Cloud Support Associate",
   "Flutter Developer",
 ];
 let wordIndex = 0;
